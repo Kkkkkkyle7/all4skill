@@ -1,0 +1,1 @@
+{"before":{"url":"https://example.org/notes","title":"版本日志","date":"2026-12-14","text":"支持导出\n刷新时间 09:00"},"after":{"url":"https://example.org/notes","title":"版本日志","date":"2026-12-20","text":"支持导出\n新增离线模式\n刷新时间 18:00"},"ignore_prefixes":["刷新时间"],"keywords":["离线"]}

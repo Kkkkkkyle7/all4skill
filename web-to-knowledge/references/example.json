@@ -1,0 +1,1 @@
+{"keywords":["缓存","离线"],"pages":[{"url":"https://example.org/guide","html":"<title>离线笔记</title><nav>菜单</nav><article><p>先将正文写入缓存。</p><p>离线时读取缓存。</p><p>离线时读取缓存。</p></article>"},{"url":"https://example.org/releases","title":"版本记录","text":"新增离线预览。\n修复排版。"}]}

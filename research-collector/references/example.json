@@ -1,0 +1,1 @@
+{"topic":"离线笔记","questions":["离线模式可导出","支持跨设备同步"],"sources":[{"url":"https://example.org/docs","title":"产品说明","text":"离线时可以导出。","claims":[{"question":"离线模式可导出","stance":"支持","quote":"离线时可以导出","location":"导出章节"}]},{"url":"https://example.org/old","title":"旧版说明","text":"旧版离线不可导出。","claims":[{"question":"离线模式可导出","stance":"反对","quote":"旧版离线不可导出","location":"限制章节"}]}]}

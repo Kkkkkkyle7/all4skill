@@ -1,0 +1,1 @@
+{"basis":"scenario","budget":90,"groups":{"新":[{"action":"原价","cost":40,"gain":60,"allowed":true},{"action":"降价","cost":30,"gain":53,"allowed":true}],"老":[{"action":"原价","cost":60,"gain":80,"allowed":true},{"action":"降价","cost":50,"gain":77,"allowed":true}]}}

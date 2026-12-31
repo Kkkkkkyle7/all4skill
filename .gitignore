@@ -1,0 +1,17 @@
+.research/
+.publish-plan.local.json
+codex-dialog-links/
+codex-dialog-links-marketplace/
+codex-dialog-links-demo.html
+/demo-*.png
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.local.*
+*.sqlite*
+*.db
+.venv/
+node_modules/
+.state/
