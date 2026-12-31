@@ -1,0 +1,1 @@
+{"authorized":true,"tasks":[{"id":"A","status":"accepted","retries":0},{"id":"B","status":"pending","retries":1,"reason":"切换话题","improvement":"开启新分支前保存恢复点"}]}

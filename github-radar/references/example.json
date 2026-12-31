@@ -1,0 +1,9 @@
+{
+  "start": "2026-01-01", "end": "2026-01-31", "topic": "chart", "min_stars": 20, "limit": 5,
+  "items": [
+    {"full_name":"demo/plot", "topics":["chart"], "pushed_at":"2026-01-12T12:00:00Z", "stargazers_count":42},
+    {"full_name":"Demo/Plot", "description":"chart tools", "pushed_at":"2026-01-11T12:00:00Z", "stargazers_count":28},
+    {"full_name":"demo/chart-kit", "pushed_at":"2026-01-20T00:00:00Z", "stargazers_count":3},
+    {"full_name":"demo/chart-old", "pushed_at":"2025-12-31T23:59:59Z", "stargazers_count":50}
+  ]
+}

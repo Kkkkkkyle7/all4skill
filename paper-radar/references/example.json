@@ -1,0 +1,9 @@
+{
+  "start":"2026-01-01", "end":"2026-01-31", "topic":"chart", "category":"cs.HC", "limit":5,
+  "items":[
+    {"id":"2601.00001v1", "title":"Chart reading", "published":"2026-01-01T00:00:00Z", "categories":["cs.HC"]},
+    {"id":"2601.00001v2", "title":"Reading visual data", "summary":"Chart design", "published":"2026-01-01T00:00:00Z", "categories":["cs.HC"]},
+    {"id":"2601.00002", "title":"Chart generation", "published":"2026-01-04T10:00:00Z", "categories":["cs.CV"]},
+    {"id":"2601.00003", "title":"Color design", "published":"2026-01-06T10:00:00Z", "categories":["cs.HC"]}
+  ]
+}

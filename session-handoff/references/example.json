@@ -1,0 +1,1 @@
+{"goal":"发布离线笔记","checkpoint":"完成页面，待回归","next":"验证断网后导出","acceptance":"导出内容与输入一致","done":["完成离线预览"],"blockers":[],"constraints":["不发布"],"artifacts":["preview.html"]}
